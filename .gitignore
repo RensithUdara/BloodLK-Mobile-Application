@@ -76,7 +76,4 @@ Thumbs.db
 android_backup/
 my_new_app/
 node_modules
-.env
-.env.*
-.env.local
-.env.production
+config.bat
