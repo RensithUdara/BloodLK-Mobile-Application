@@ -75,5 +75,8 @@ Thumbs.db
 # Local backups / scratch folders
 android_backup/
 my_new_app/
-config.bat
 node_modules
+.env
+.env.*
+.env.local
+.env.production
